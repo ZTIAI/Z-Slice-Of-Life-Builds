@@ -1,0 +1,27 @@
+{
+  "pc": {
+    "version": "d79da2d6a6b1a8ccc10479179e87e50363e2ecd7bcafc947556104e7a82bb959",
+    "pretty_version": "playtest-0.7",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/pc.files.rpu",
+    "rpu_digest": "ee0f5e8f2ba6f7b8f2cc7e243aacf5318d0c2f2229193b9eab6829ef0bd119cd"
+  },
+  "linux": {
+    "version": "60a1d8e40d66f0be0963777c024dc0e4d0daec8e91e1b57cac2399ef20bf2841",
+    "pretty_version": "playtest-0.7",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/linux.files.rpu",
+    "rpu_digest": "3d7e6574616be81930e0bef1d45d7f59022c52b6a5275958dda24877f68e3625"
+  },
+  "mac": {
+    "version": "4d926fdfd573e368d5605c0b54956aa456610af19dec0414de35600a550a2b8c",
+    "pretty_version": "playtest-0.7",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/mac.files.rpu",
+    "rpu_digest": "a82e42795cfea28575f2049bf7fe5306f9bbe962f482aa7858a1e3ba24b8c2dd"
+  },
+  "zsol_notes": {
+    "changelog": "Two fixes: no more flickering line under characters at the bottom of the screen, and no more green edges around windows (the Spire lobby and eight other rooms).",
+    "version": "Playtest 0.7"
+  }
+}
