@@ -1,0 +1,27 @@
+{
+  "pc": {
+    "version": "4c296828b678eb7c1c20d52489c732d33b460e3e8ddb19986404c541bde8f0d6",
+    "pretty_version": "playtest-0.8",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/pc.files.rpu",
+    "rpu_digest": "e1048154a99f2739df5a93f86a92797fa743cb27f7a4b414a744f12f986b0803"
+  },
+  "linux": {
+    "version": "dc0a39c5774e1105ae2e31f9c1eef219cdaa7dd6d4468ae1aa61402346947470",
+    "pretty_version": "playtest-0.8",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/linux.files.rpu",
+    "rpu_digest": "7cf6a5b21728d9a97d37c08bfb60e0324aab5e130ec32f791cdba20da5a55fc6"
+  },
+  "mac": {
+    "version": "723e2c92ea02c9b73b3e1d22439f9b8cf6f05460ea98d4fbc996709430e2e36e",
+    "pretty_version": "playtest-0.8",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/mac.files.rpu",
+    "rpu_digest": "95715ca4ff20251177e4a1535be6521f6431f7e57196729880c5fe3cdbb6c5ef"
+  },
+  "zsol_notes": {
+    "changelog": "Every character now has their picture (Cali, Sukhoi, Handler Vickers, the Combat Maids and seven more). Desk Work looks brand new: real papers, stamps, signatures and press photos. Evenings are really dark now. New music for New Year's Eve, the ballroom, the audits, the Spire at night and the good endings; a real siren; a few new rumours about the Secretary; and the full credits in the game.",
+    "version": "Playtest 0.8"
+  }
+}
