@@ -1,0 +1,27 @@
+{
+  "pc": {
+    "version": "d99e97a46e3995f4e920d9cc3a45ed328051096676a5529b146bc30d685910b2",
+    "pretty_version": "playtest-0.8.1",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/pc.files.rpu",
+    "rpu_digest": "c4e5f6b5e9b25404d6010b2d28bde2dded2ca0091ed0798482d6106948198df5"
+  },
+  "linux": {
+    "version": "dca3443a41a3e0767c9c6e961f8b3fd1259a768b19ca552cbee549f7267b4530",
+    "pretty_version": "playtest-0.8.1",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/linux.files.rpu",
+    "rpu_digest": "ba5ce7be7c8fb01eb16c3c80cf182d660e60252c08a10ed9fa501018895f845a"
+  },
+  "mac": {
+    "version": "a1c83f5a9fe67cc1415b514523bfdee1040c45f9744327bc65c77d8a6814afae",
+    "pretty_version": "playtest-0.8.1",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/mac.files.rpu",
+    "rpu_digest": "147bf9c550dad5665e20ed9b4e44309854f1ba6c7600d2c93734cd0df37315d8"
+  },
+  "zsol_notes": {
+    "changelog": "New pictures for every character, a brand new look for Desk Work, dark evenings and new music. Plus one small fix.",
+    "version": "Playtest 0.8.1"
+  }
+}
