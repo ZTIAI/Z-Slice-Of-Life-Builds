@@ -1,0 +1,27 @@
+{
+  "pc": {
+    "version": "ed400fa9e02248692302d4072bdda5a26551ec2ceb5b10487dd53ddad4eefef8",
+    "pretty_version": "playtest-0.9",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/pc.files.rpu",
+    "rpu_digest": "6aca61397e7b88043561b335a05e75249b4d9f01083a339dff9b6a1641c3be7e"
+  },
+  "linux": {
+    "version": "38e6876d0ef35f4d1ee61537558481f652804bcd41808f9bce9795a0205b48b7",
+    "pretty_version": "playtest-0.9",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/linux.files.rpu",
+    "rpu_digest": "e511d5d5f37bb26d2d483f50abe9c0bbd3b13858de472b4f723c74ddfc7cb893"
+  },
+  "mac": {
+    "version": "abf8f482c55d6c5e65cdc6426fc64b4d5732b3db74dee5d460f9a188cb2622ae",
+    "pretty_version": "playtest-0.9",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/mac.files.rpu",
+    "rpu_digest": "3eca51a1b209ab6eb3064b3a48636220927c04f2f68206ecfa24538769b36724"
+  },
+  "zsol_notes": {
+    "changelog": "A new desk for Desk Work, realistic papers, ten visitors with favours, a new way to lose, and a bug button that reaches the author.",
+    "version": "Playtest 0.9"
+  }
+}
