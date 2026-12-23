@@ -1,0 +1,27 @@
+{
+  "pc": {
+    "version": "124adea1a2745dd3d42a1978472e0778c3653433c0a751dd6aca83c80bdc959d",
+    "pretty_version": "playtest-0.10",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/pc.files.rpu",
+    "rpu_digest": "2983fa2d86b43deae63d91c3b783b7a3ad3f7acd840142707d2c47e3caa912bf"
+  },
+  "linux": {
+    "version": "7cc97b8d6adc20a833b233a53e5919d7b26e003d547e908b9e309d38eb23f9d8",
+    "pretty_version": "playtest-0.10",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/linux.files.rpu",
+    "rpu_digest": "e5d180ef6eae04440b2170ffebb68016d7a54436e8beb21af0b59a4c0454927d"
+  },
+  "mac": {
+    "version": "a414a23cc49a264b643a8eea069bfd0be0168efba78b60c9b3d2ba412eb7216f",
+    "pretty_version": "playtest-0.10",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/mac.files.rpu",
+    "rpu_digest": "d3db623f6bb858ffc074c0c28d9b76e165800f7bcd2105a003db8df23fc9fd32"
+  },
+  "zsol_notes": {
+    "changelog": "Text your colleagues after work on your new phone. A new start screen with the real Spire, many new pictures, and the three bugs you reported are fixed.",
+    "version": "Playtest 0.10"
+  }
+}
