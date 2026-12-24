@@ -1,0 +1,27 @@
+{
+  "pc": {
+    "version": "5a12bfd2180819d7e9cda13c05d3ca62a4ee6626e1293e030f85005807c32e7e",
+    "pretty_version": "playtest-0.11",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/pc.files.rpu",
+    "rpu_digest": "402e822d15b971f5be242e99aab204a464f339cbd4f0ac1cace98b74874f6ac3"
+  },
+  "linux": {
+    "version": "ff2d0e297f3ba09ec47de5e937960f8e92bacd1ee9d477d6a29fee8531538f86",
+    "pretty_version": "playtest-0.11",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/linux.files.rpu",
+    "rpu_digest": "0888e3de1f56d6a9df196b89db6e802213afa10cb340014697bcd113cce701a8"
+  },
+  "mac": {
+    "version": "f880277e12ce95f4c33d26fd90c3577ed60551a91869691cd93e11ea87b06806",
+    "pretty_version": "playtest-0.11",
+    "renpy_version": "8.6.0.26111403",
+    "rpu_url": "rpu/mac.files.rpu",
+    "rpu_digest": "e0fd64df2507a41f11372de3c16766203a07d81f6207ae78fb2ad89b472ab4b9"
+  },
+  "zsol_notes": {
+    "changelog": "The Spire now looks the same everywhere: the tower from the start screen is in every scene, news photo and window, by day, by night and on New Year's Eve.",
+    "version": "Playtest 0.11"
+  }
+}
